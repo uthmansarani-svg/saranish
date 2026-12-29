@@ -1607,22 +1607,26 @@ video {
   filter: invert(1) hue-rotate(180deg);
 }
 
-/* sparse gold dots (rgb(159,111,0) shows as gold after the filter above) */
+/* falling gold stars */
 html::after {
   content: "";
   position: fixed;
   inset: 0;
   pointer-events: none;
   z-index: 9999;
-  opacity: 0.55;
+  opacity: 0.7;
   background-image:
-    radial-gradient(circle at 40px 60px, rgb(159,111,0) 0 2.5px, transparent 3.5px),
-    radial-gradient(circle at 190px 140px, rgb(159,111,0) 0 1.5px, transparent 2.5px),
-    radial-gradient(circle at 110px 230px, rgb(159,111,0) 0 2px, transparent 3px);
-  background-size: 310px 290px, 370px 330px, 430px 410px;
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='230' height='290'%3E%3Cpath transform='translate(30 40) scale(0.8)' fill='%239f6f00' d='M10 0L12.5 7.5L20 10L12.5 12.5L10 20L7.5 12.5L0 10L7.5 7.5Z'/%3E%3C/svg%3E"),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='310' height='370'%3E%3Cpath transform='translate(170 200) scale(0.55)' fill='%239f6f00' d='M10 0L12.5 7.5L20 10L12.5 12.5L10 20L7.5 12.5L0 10L7.5 7.5Z'/%3E%3C/svg%3E"),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='190' height='430'%3E%3Cpath transform='translate(90 310) scale(0.4)' fill='%239f6f00' d='M10 0L12.5 7.5L20 10L12.5 12.5L10 20L7.5 12.5L0 10L7.5 7.5Z'/%3E%3C/svg%3E");
+  animation: star-rain 9s linear infinite;
+}
+@keyframes star-rain {
+  from { background-position: 0 0, 0 0, 0 0; }
+  to { background-position: 0 290px, 0 370px, 0 430px; }
 }
 
-/* big gold name, faint enough to keep the page readable */
+/* shining gold name */
 html::before {
   content: "ABOLFAZL.SARANI";
   position: fixed;
@@ -1633,13 +1637,26 @@ html::before {
   direction: ltr;
   text-align: center;
   white-space: nowrap;
-  font: 700 8vw/1 Georgia, "Times New Roman", serif;
+  font: 700 8vw/1.3 Georgia, "Times New Roman", serif;
   letter-spacing: 0.04em;
-  color: rgb(159,111,0);
-  opacity: 0.22;
+  background: linear-gradient(110deg, #9f6f00 30%, #4a3000 45%, #d0a840 50%, #4a3000 55%, #9f6f00 70%);
+  background-size: 250% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 0 10px rgba(159,111,0,0.8));
+  opacity: 0.35;
   pointer-events: none;
   z-index: 9998;
-}.mark-wrap { position: relative; }
+  animation: name-shine 4s linear infinite;
+}
+@keyframes name-shine {
+  from { background-position: 100% 0; }
+  to { background-position: -150% 0; }
+}
+
+/* icon */
+.mark-wrap { position: relative; }
 .mark-wrap::after {
   content: "";
   position: absolute;
@@ -1648,4 +1665,18 @@ html::before {
   border-radius: 24%;
   background: #fffaf0 url("/logo.png?v=2") center / cover no-repeat;
   filter: invert(1) hue-rotate(180deg);
+}
+
+/* two birds bathing */
+body::after {
+  content: "";
+  position: fixed;
+  left: 10px;
+  bottom: 10px;
+  width: min(240px, 45vw);
+  aspect-ratio: 12 / 7;
+  background: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20240%20140%22%20width%3D%22240%22%20height%3D%22140%22%3E%3Cstyle%3E.a%7Banimation%3Ab%201.6s%20ease-in-out%20infinite%7D.c%7Banimation%3Ab%201.6s%20ease-in-out%20.8s%20infinite%7D.w%7Btransform-origin%3A-14px%20-4px%3Banimation%3Af%20.5s%20ease-in-out%20infinite%20alternate%7D.d%7Banimation%3As%201.1s%20ease-out%20infinite%7D%40keyframes%20b%7B50%25%7Btransform%3AtranslateY%287px%29%7D%7D%40keyframes%20f%7Bto%7Btransform%3Arotate%28-28deg%29%7D%7D%40keyframes%20s%7Bfrom%7Btransform%3AtranslateY%288px%29%3Bopacity%3A1%7Dto%7Btransform%3AtranslateY%28-22px%29%3Bopacity%3A0%7D%7D%3C/style%3E%3Cg%20transform%3D%22translate%2868%2092%29%22%3E%3Cg%20class%3D%22a%22%3E%3Cellipse%20cx%3D%220%22%20cy%3D%220%22%20rx%3D%2226%22%20ry%3D%2219%22%20fill%3D%22%23f2d47a%22/%3E%3Ccircle%20cx%3D%2218%22%20cy%3D%22-20%22%20r%3D%2213%22%20fill%3D%22%23f2d47a%22/%3E%3Cpath%20d%3D%22M29%20-22L44%20-17L29%20-13Z%22%20fill%3D%22%23e8962e%22/%3E%3Ccircle%20cx%3D%2222%22%20cy%3D%22-23%22%20r%3D%222.5%22%20fill%3D%22%23222%22/%3E%3Cpath%20class%3D%22w%22%20d%3D%22M-14%20-4Q-2%20-20%2014%20-2Q0%2010%20-14%20-4Z%22%20fill%3D%22%23c5a45d%22/%3E%3C/g%3E%3C/g%3E%3Cg%20transform%3D%22translate%28172%2092%29%20scale%28-1%201%29%22%3E%3Cg%20class%3D%22c%22%3E%3Cellipse%20cx%3D%220%22%20cy%3D%220%22%20rx%3D%2226%22%20ry%3D%2219%22%20fill%3D%22%238ec5e8%22/%3E%3Ccircle%20cx%3D%2218%22%20cy%3D%22-20%22%20r%3D%2213%22%20fill%3D%22%238ec5e8%22/%3E%3Cpath%20d%3D%22M29%20-22L44%20-17L29%20-13Z%22%20fill%3D%22%23e8962e%22/%3E%3Ccircle%20cx%3D%2222%22%20cy%3D%22-23%22%20r%3D%222.5%22%20fill%3D%22%23222%22/%3E%3Cpath%20class%3D%22w%22%20d%3D%22M-14%20-4Q-2%20-20%2014%20-2Q0%2010%20-14%20-4Z%22%20fill%3D%22%23c5a45d%22/%3E%3C/g%3E%3C/g%3E%3Cg%20class%3D%22d%22%20fill%3D%22%235aaede%22%3E%3Ccircle%20cx%3D%22105%22%20cy%3D%2280%22%20r%3D%224%22/%3E%3Ccircle%20cx%3D%22120%22%20cy%3D%2266%22%20r%3D%223%22/%3E%3Ccircle%20cx%3D%22136%22%20cy%3D%2282%22%20r%3D%224%22/%3E%3Ccircle%20cx%3D%2224%22%20cy%3D%2286%22%20r%3D%223%22/%3E%3Ccircle%20cx%3D%22218%22%20cy%3D%2286%22%20r%3D%223%22/%3E%3C/g%3E%3Cpath%20d%3D%22M5%20104Q35%2092%2065%20104T125%20104T185%20104T235%20104V132Q120%20144%205%20132Z%22%20fill%3D%22%237cc4ee%22%20opacity%3D%220.75%22/%3E%3C/svg%3E") center / contain no-repeat;
+  filter: invert(1) hue-rotate(180deg);
+  pointer-events: none;
+  z-index: 9997;
 }
