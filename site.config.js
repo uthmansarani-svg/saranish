@@ -1,7 +1,7 @@
 
   // ── Social Accounts ──
   social: {
-    telegram: "",
+    telegram: "@nova_config_shop",
     youtube: "",
     instagram: "",
     github: "",
@@ -15,7 +15,7 @@
         fa: "تلگرام شخصی",
         en: "Telegram Personal"
       },
-      url: ""
+      url: "https://t.me/ablfazl_sarani"
     },
     channel: {
       label: {
