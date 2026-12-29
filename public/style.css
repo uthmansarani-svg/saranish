@@ -1597,7 +1597,7 @@ html.lite .xm-tree, html.lite #xmas-lights i{ animation:none; }
 html {
   background: #0a0c14;
   /* dark -> light, keeps hues, warms toward cream and gold */
-  filter: invert(1) hue-rotate(180deg) sepia(0.35) saturate(1.1);
+  filter: invert(1) hue-rotate(180deg) sepia(0.35) saturate(1.1) contrast(1.12);
   min-height: 100%;
 }
 
@@ -1605,4 +1605,38 @@ html {
 img,
 video {
   filter: invert(1) hue-rotate(180deg);
+}
+
+/* sparse gold dots (rgb(159,111,0) shows as gold after the filter above) */
+html::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 9999;
+  opacity: 0.55;
+  background-image:
+    radial-gradient(circle at 40px 60px, rgb(159,111,0) 0 2.5px, transparent 3.5px),
+    radial-gradient(circle at 190px 140px, rgb(159,111,0) 0 1.5px, transparent 2.5px),
+    radial-gradient(circle at 110px 230px, rgb(159,111,0) 0 2px, transparent 3px);
+  background-size: 310px 290px, 370px 330px, 430px 410px;
+}
+
+/* big gold name, faint enough to keep the page readable */
+html::before {
+  content: "ABOLFAZL.SARANI";
+  position: fixed;
+  left: 0;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  direction: ltr;
+  text-align: center;
+  white-space: nowrap;
+  font: 700 8vw/1 Georgia, "Times New Roman", serif;
+  letter-spacing: 0.04em;
+  color: rgb(159,111,0);
+  opacity: 0.22;
+  pointer-events: none;
+  z-index: 9998;
 }
