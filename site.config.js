@@ -26,7 +26,7 @@ const config = {
     telegram: "",
     youtube: "",
     instagram: "",
-    github: "",
+    github: "uthmansarani-svg",
     featuredRepo: ""
   },
 
