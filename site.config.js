@@ -23,7 +23,7 @@ const config = {
 
   // ── Social Accounts ──
   social: {
-    telegram: "",
+    telegram: "@nova_config_shop",
     youtube: "",
     instagram: "",
     github: "uthmansarani-svg",
@@ -33,7 +33,7 @@ const config = {
   // ── Custom Links ──
   links: [
     { id: "telegram", label: { fa: "آیدی تلگرام", en: "Telegram ID" }, url: "https://t.me/ablfazl_sarani", icon: "chat", color: "197,164,93", handle: "@ablfazl_sarani" },
-    { id: "channel", label: { fa: "کانال تلگرام", en: "Telegram Channel" }, url: "https://t.me/nova_config_shop", icon: "chat", color: "197,164,93", handle: "@nova_config_shop" }
+    { id: "channel", label: { fa: "کانال تلگرام", en: "Telegram Channel" }, url: "", icon: "chat", color: "197,164,93", handle: "@nova_config_shop" }
   ],
 
   // ── Projects ──
