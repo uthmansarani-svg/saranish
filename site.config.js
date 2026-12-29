@@ -33,7 +33,7 @@ export default {
     telegram: "@ablfazl_sarani", //      public channel username
     youtube: "YouTube", //        channel handle
     instagram: "instagram",
-    github: "uthmansarani_svg",
+    github: "uthmansarani-svg",
     featuredRepo: "docs" //       one of your GitHub repositories to show as a card, "" to hide it
   },
 
