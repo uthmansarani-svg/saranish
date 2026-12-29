@@ -23,7 +23,7 @@ const config = {
 
   // ── Social Accounts ──
   social: {
-    telegram: "@nova_config_shop",
+    telegram: "",
     youtube: "",
     instagram: "",
     github: "uthmansarani-svg",
