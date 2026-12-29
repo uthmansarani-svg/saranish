@@ -1593,3 +1593,16 @@ html.lite .xm-tree, html.lite #xmas-lights i{ animation:none; }
 @media (max-width:999px){ .xm-orn.far{ display:none; } }
 @media (max-width:640px){ .xm-tree{ font-size:56px; } .xm-gift{ left:78px; font-size:30px; } }
 @media (prefers-reduced-motion: reduce){ #xmas-snow{ display:none; } .xm-tree, .xm-orn, .xm-sp, html.xmas #xmas-lights i{ animation:none; } }
+/* ── Sarani light theme: paste at the END of public/style.css ── */
+html {
+  background: #0a0c14;
+  /* dark -> light, keeps hues, warms toward cream and gold */
+  filter: invert(1) hue-rotate(180deg) sepia(0.35) saturate(1.1);
+  min-height: 100%;
+}
+
+/* keep real pictures in their true colours */
+img,
+video {
+  filter: invert(1) hue-rotate(180deg);
+}
