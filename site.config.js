@@ -32,9 +32,8 @@ const config = {
 
   // ── Custom Links ──
   links: [
-    { id: "telegram", label: { fa: "تلگرام شخصی", en: "Telegram Personal" }, url: "https://t.me/Gholami", icon: "chat", color: "197,164,93", handle: "@Gholami" }
-    // کانال: بعد از گذاشتن آیدی، یک ویرگول بعد از خط بالا بگذار و // خط زیر را پاک کن
-    // { id: "channel", label: { fa: "کانال تلگرام", en: "Telegram Channel" }, url: "https://t.me/CHANNEL", icon: "chat", color: "197,164,93", handle: "@CHANNEL" }
+    { id: "telegram", label: { fa: "آیدی تلگرام", en: "Telegram ID" }, url: "https://t.me/ablfazl_sarani", icon: "chat", color: "197,164,93", handle: "@ablfazl_sarani" },
+    { id: "channel", label: { fa: "کانال تلگرام", en: "Telegram Channel" }, url: "https://t.me/nova_config_shop", icon: "chat", color: "197,164,93", handle: "@nova_config_shop" }
   ],
 
   // ── Projects ──
