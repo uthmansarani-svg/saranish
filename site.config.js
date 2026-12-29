@@ -24,10 +24,10 @@ export default {
   // ── Social Accounts ──
   // Configure your accounts later
   social: {
-    telegram: "",
+    telegram: "@ablfzl_sarani",
     youtube: "",
     instagram: "",
-    github: "",
+    github: "uthmansarani-svg",
     featuredRepo: ""
   },
 
