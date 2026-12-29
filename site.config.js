@@ -23,17 +23,16 @@ const config = {
 
   // ── Social Accounts ──
   social: {
-    telegram: "@nova_cinfig_shop",
+    telegram: "nova_config_shop",
     youtube: "",
     instagram: "",
-    github: "uthmansarani-svg",
+    github: "",
     featuredRepo: ""
   },
 
   // ── Custom Links ──
   links: [
-    { id: "telegram", label: { fa: "آیدی تلگرام", en: "Telegram ID" }, url: "https://t.me/ablfazl_sarani", icon: "chat", color: "197,164,93", handle: "@ablfazl_sarani" },
-    { id: "channel", label: { fa: "کانال تلگرام", en: "Telegram Channel" }, url: "", icon: "chat", color: "197,164,93", handle: "@nova_config_shop" }
+    { id: "telegram", label: { fa: "آیدی تلگرام", en: "Telegram ID" }, url: "https://t.me/ablfazl_sarani", icon: "chat", color: "197,164,93", handle: "@ablfazl_sarani" }
   ],
 
   // ── Projects ──
@@ -67,7 +66,7 @@ const config = {
   theme: {
     accent: {
       a1: [197, 164, 93],
-      a2: [232, 213, 166]
+      a2: [255, 248, 231]
     }
   },
 
