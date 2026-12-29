@@ -1668,3 +1668,11 @@ html::after {
   to { background-position: 0 290px, 0 370px, 0 430px; }
 }
 
+
+/* readable badges (member count, stars) and buttons */
+.chip{ background: #fff; box-shadow: 0 3px 10px rgba(130,100,30,.14); }
+.chip .num, .chip.copied .num{ color: var(--text); }
+.chip .unit{ color: var(--text); filter: none; opacity: 1; }
+.chip.loading .num{ color: transparent; }
+.act{ color: var(--text); }
+.wmap .chip{ background: rgba(255,255,255,.08); }
