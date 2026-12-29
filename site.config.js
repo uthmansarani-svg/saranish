@@ -32,7 +32,7 @@ const config = {
 
   // ── Custom Links ──
   links: [
-    { id: "telegram", label: { fa: "آیدی تلگرام", en: "Telegram ID" }, url: "https://t.me/ablfazl_sarani", icon: "chat", color: "197,164,93", handle: "@ablfazl_sarani" }
+    { id: "chat", label: { fa: "آیدی تلگرام", en: "Telegram ID" }, url: "https://t.me/ablfazl_sarani", icon: "chat", color: "197,164,93", handle: "@ablfazl_sarani" }
   ],
 
   // ── Projects ──
