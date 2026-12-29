@@ -26,7 +26,7 @@ const config = {
     telegram: "nova_config_shop",
     youtube: "",
     instagram: "",
-    github: "",
+    github: "uthmansarani-svg",
     featuredRepo: ""
   },
 
